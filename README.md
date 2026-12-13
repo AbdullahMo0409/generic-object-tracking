@@ -109,3 +109,9 @@ The project focuses on understanding the tracking pipeline rather than building 
 - Add support for multiple object tracking
 - Export the tracked output video
 - Add a simple user interface for uploading and tracking videos
+
+  ## Contributors
+
+- [Abdullah Mohamed](https://github.com/AbdullahMo0409)
+- [Kareem Ahmed] 
+- [Aly Ayman](https://github.com/AlyAyman22)
